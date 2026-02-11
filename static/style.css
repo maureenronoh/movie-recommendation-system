@@ -1,0 +1,299 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    color: white;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+.content {
+    display: grid;
+    gap: 40px;
+}
+
+.movies-section, .recommendations-section {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.movies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.movie-card {
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 20px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.movie-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.movie-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.movie-year {
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+}
+
+.movie-genres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+
+.genre-tag {
+    background: #667eea;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+}
+
+.rating-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.stars {
+    display: flex;
+    gap: 5px;
+}
+
+.star {
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #ddd;
+    transition: color 0.2s;
+}
+
+.star:hover,
+.star.active {
+    color: #ffd700;
+}
+
+.current-rating {
+    font-size: 0.9rem;
+    color: #666;
+    margin-left: 10px;
+}
+
+.btn-primary {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-bottom: 20px;
+}
+
+.btn-primary:hover {
+    background: #5568d3;
+}
+
+.recommendation-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.recommendation-card .movie-title {
+    color: white;
+}
+
+.recommendation-card .movie-year,
+.recommendation-card .movie-genres {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.recommendation-card .genre-tag {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.score {
+    font-size: 0.9rem;
+    margin-top: 10px;
+    opacity: 0.9;
+}
+
+.watch-btn {
+    width: 100%;
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    margin-top: 10px;
+    transition: background 0.2s;
+}
+
+.watch-btn:hover {
+    background: #5568d3;
+}
+
+.watch-btn-light {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.watch-btn-light:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.watch-providers {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.recommendation-card .watch-providers {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.provider-section {
+    margin-bottom: 10px;
+}
+
+.provider-section strong {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+.provider-logos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.provider-logo {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.provider-info {
+    font-size: 0.85rem;
+    color: #666;
+    font-style: italic;
+}
+
+.recommendation-card .provider-info {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.tmdb-link {
+    display: inline-block;
+    color: #667eea;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 6px 12px;
+    background: #f0f0f0;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    transition: background 0.2s;
+}
+
+.tmdb-link:hover {
+    background: #e0e0e0;
+}
+
+.recommendation-card .tmdb-link {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.recommendation-card .tmdb-link:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.loading {
+    font-size: 0.85rem;
+    color: #999;
+    font-style: italic;
+}
+
+.generic-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.generic-link {
+    display: block;
+    padding: 10px 15px;
+    background: #f8f9fa;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #333;
+    font-size: 0.9rem;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.generic-link:hover {
+    background: #e9ecef;
+    transform: translateX(5px);
+}
+
+.recommendation-card .generic-link {
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+}
+
+.recommendation-card .generic-link:hover {
+    background: rgba(255, 255, 255, 0.25);
+}

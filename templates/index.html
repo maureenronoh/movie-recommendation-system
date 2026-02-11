@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Recommender</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎬 Movie Recommender</h1>
+            <p>Rate movies to get personalized recommendations</p>
+        </header>
+
+        <div class="content">
+            <section class="movies-section">
+                <h2>Rate Movies</h2>
+                <div id="movies-list" class="movies-grid"></div>
+            </section>
+
+            <section class="recommendations-section">
+                <h2>Your Recommendations</h2>
+                <button id="get-recommendations" class="btn-primary">Get Recommendations</button>
+                <div id="recommendations-list" class="movies-grid"></div>
+            </section>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
